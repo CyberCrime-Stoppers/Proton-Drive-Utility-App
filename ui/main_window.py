@@ -4,7 +4,7 @@ Main Window for PDUA — v2 architecture
 Uses the unified TransferPage + FileExplorerPage registration loops.
 Replaces 14 individual page imports with 2 loops.
 
-Version v1.2.11-alpha (Still in testing & Fixes)
+Version v1.4.10-alpha (Still in testing & Fixes)
 """
 import gi
 gi.require_version("Gtk", "4.0")
@@ -39,7 +39,7 @@ TRANSFER_PAGES = [
 class MainWindow(Adw.ApplicationWindow):
     def __init__(self, **kwargs):
         super().__init__(**kwargs)
-        self.set_title(f"Proton Drive Utility App v9.3.10-Alpha \n PDUA")
+        self.set_title(f"Proton Drive Utility App v9.4.10-Alpha \n PDUA")
         self.set_default_size(1000, 800)
 
         # ---- Header Bar with Menu Button ----
@@ -88,6 +88,10 @@ class MainWindow(Adw.ApplicationWindow):
         self.pages["mydir"] = FileExplorerPage(
             root="/", title="Drive Explorer", on_navigate=self.navigate_to
         )
+        self.pages["autosync"] = self._build_autosync_page()
+        self.pages["servicestatus"] = self._build_services_status_page()
+        self.pages["sharemanager"] = self._build_share_manager_page()
+        self.pages["storage"] = self._build_storage_size_page()
         
         # --- Pup sub-folders (My Files, Albums, Photos) ---
         self.pages["myfiles"] = FileExplorerPage(
@@ -159,6 +163,22 @@ class MainWindow(Adw.ApplicationWindow):
         from ui.function.config.sync_center_page import SyncCenterPage
         return SyncCenterPage(on_navigate=self.navigate_to)
 
+    def _build_autosync_page(self):
+        from ui.function.config.sync_settings_page import SyncSettingsPage
+        return SyncSettingsPage(on_navigate=self.navigate_to)
+
+    def _build_services_status_page(self):
+        from ui.function.config.services_status_page import ServicesStatusPage
+        return ServicesStatusPage(on_navigate=self.navigate_to)
+
+    def _build_share_manager_page(self):
+        from ui.function.config.share_manager_page import ShareManagerPage
+        return ShareManagerPage(on_navigate=self.navigate_to)
+
+    def _build_storage_size_page(self):
+        from ui.function.config.storage_size_page import StorageSizePage
+        return StorageSizePage(on_navigate=self.navigate_to)
+
     def _build_settings_page(self):
         from ui.function.config.settings_page import SettingsPage
         return SettingsPage(on_navigate=self.navigate_to)
@@ -177,6 +197,9 @@ class MainWindow(Adw.ApplicationWindow):
             ("⚡ Sync Center", "synccenterpage"),
             ("🗃️ File Explorer", "mydir"),
             ("🛞 AutoSync Setup", "autosync"),
+            ("🛡 Services Status", "servicestatus"),
+            ("🔗 Share Manager", "sharemanager"),
+            ("💾 Storage & Sizes", "storage"),
         ]:
             container.append(self._make_nav_button(label, key))
 
