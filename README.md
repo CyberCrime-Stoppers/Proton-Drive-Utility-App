@@ -64,7 +64,7 @@ _________________________________________________________
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="screenshot/v9310-alpha/v9.3.10alpha-home-page.png" alt="Proton Drive Utility App - Home Page -> Information & the Original Author on the Proton Drive Utility App " width="100%">
+<img src="screenshot/v9410-alpha/dark-mode-full-window-view.png" alt="Proton Drive Utility App - Home Page -> Information & the Original Author on the Proton Drive Utility App " width="100%">
  <br>
 <sub>
  <br>
@@ -72,7 +72,7 @@ _________________________________________________________
  <h4>Proton Drive Utility App (PDUA).</h4> 
  <br>
 </td>
-<td width="50%" valign="top"> <img src="screenshot/v9310-alpha/v9.3.10alpha-login-windowing.png" alt="Proton Regular Login -> as you would use the login method in Command Line Interface." width="100%"> 
+<td width="50%" valign="top"> <img src="screenshot/v9410-alpha/dark-mode-login-window.png" alt="Proton Regular Login -> as you would use the login method in Command Line Interface." width="100%"> 
  <br> 
 <sub>
  <br>
@@ -105,7 +105,7 @@ _________________________________________________________
  <br> 
 <sub>
  <br>
-<td width="50%" valign="top"> <img src="screenshot/v9310-alpha/v9.3.10alpha-home-page-drop-menu.png" alt="DropDown Menu -> Listed of options Login, New Window, Prefernces, Appearances, and Help." width="100%"> 
+<td width="50%" valign="top"> <img src="screenshot/v9410-alpha/dark-mode-home-screen-social-and-drop-down-menu.png" alt="DropDown Menu -> Listed of options Login, New Window, Prefernces, Appearances, and Help." width="100%"> 
  <br> 
 <sub>
  <br>
@@ -124,7 +124,7 @@ _________________________________________________________
 </table>
 
 <table>
-<td width="50%" valign="top"> <img src="screenshot/v9310-alpha/v9.3.10alpha-file-explorer.png" alt="Proton Drive Album User Interface - first time to manage and View your Albums and Pictures/Videos." width="100%"> 
+<td width="50%" valign="top"> <img src="screenshot/v9410-alpha/dark-mode-file-explorer.png" alt="Proton Drive Album User Interface - first time to manage and View your Albums and Pictures/Videos." width="100%"> 
  <br> 
 <sub>
  <br>
