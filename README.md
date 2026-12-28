@@ -1,3 +1,6 @@
+## DO NOT INSTALL IF YOU DON'T KNOW WHAT YOUR DOING, THIS IS STILL IN EARLY DEVELOPMENT, USE IT AT YOUR OWN RISK. TESTING STAGES.
+## AI DRIVEN, THEN A HUMAN WILL GO THROUGH AND FIX, DEBUG FOR BETTERING FOR POWER USERS, AND ITS FUTURE GOAL
+
 <img src="applogo/pdua-rainbow-transparent-small-width.png" width="125" height="150" alt="Logo"> <br>
  #### Proton Drive Utility App (PDUA); CyberCrime-Stoppers (CCS). is the original & Founder of the Developement of this Linux APP. Proudly on Developing this App for Proton AG Users. <br> For users that want more with their Cloud Drive situations. 
  
